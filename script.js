@@ -4,9 +4,9 @@ import { animateLanguage, refreshLanguage, refreshScene, updateProgress } from '
 const portugueseProjects = {
   broker: {
     category: 'Gestão comercial',
-    description: 'Desenvolvi uma plataforma para a Broker Corretora acompanhar vendas e metas. Os gestores têm um painel executivo e os corretores acompanham os resultados em tempo real na TV.',
+    description: 'Criei o SABE, sistema web que centralizou a operação da Consultoria na Broker Corretora. Os gestores acompanham vendas e metas em um painel executivo, e os corretores veem os resultados em tempo real na TV.',
     problem: 'Os dados ficavam espalhados em planilhas. A equipe precisava digitar informações várias vezes e enviar comunicados manualmente.',
-    result: 'A importação de dados do Excel e o envio automático de e-mails reduziram em 60% o tempo de processamento dos dados comerciais. O sistema também envia alertas pelo WhatsApp.',
+    result: 'O SABE reduziu em 60% o tempo de processamento dos dados comerciais. A equipe agora importa dados do Excel e o sistema envia e-mails automáticos e alertas pelo WhatsApp.',
     techs: ['React 18', 'TypeScript', 'Vite 7', 'Tailwind CSS', 'Shadcn UI', 'React Query', 'Supabase', 'PostgreSQL', 'Realtime', 'Edge Functions', 'Resend API', 'Vitest']
   },
   bot: {

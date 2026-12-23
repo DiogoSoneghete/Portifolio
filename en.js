@@ -19,7 +19,7 @@ export const english = {
   explore: "Scroll to explore",
   featured: "Featured projects",
   all: "All",
-  broker: "Automating spreadsheets and emails cut sales data processing time by 60%.",
+  broker: "I built the web app that centralized the Consulting team’s operations and cut sales data processing time by 60%.",
   details: "View details",
   openApp: "Open app",
   botTitle: "WhatsApp bot",
@@ -33,17 +33,17 @@ export const english = {
   aboutMe: "About me",
   location: "Vila Velha, ES · Brazil",
   viewResume: "View résumé",
-  bio: "I like to see how people work firsthand. At Broker Corretora, that helped me spot repetitive spreadsheet tasks and build a sales management system to automate them.",
+  bio: "I like to see how people work firsthand. At Broker Corretora, I saw the Consulting team entering the same data into several spreadsheets. I built SABE to bring sales, targets and team updates together in one place.",
   work: "I work across the stack, from the user interface to the database. I also manage IT infrastructure, backups and deployments.",
-  timeSaved: "less time spent processing sales data",
+  timeSaved: "less time spent processing sales data with SABE",
   support: "employees supported by IT",
   products: "projects featured in this portfolio",
   currentDates: "Jun 2026 — Present",
   currentTitle: "Junior Full-Stack Developer",
-  currentWork: "I work with business teams to set priorities, choose the architecture and agree on deadlines. I redesigned the sales system to support new integrations and larger data volumes. I also implemented backups and set up a release process using Git and Docker.",
+  currentWork: "I work with business teams to set priorities, choose the architecture and agree on deadlines. I redesigned SABE to support new integrations and larger data volumes. I also implemented backups and set up a release process using Git and Docker.",
   internDates: "Oct 2025 — Jun 2026",
   internTitle: "IT and Software Development Intern",
-  internWork: "I built the sales management system with React and Supabase, integrated Excel spreadsheets, automated email delivery and created real-time dashboards for sales targets. I also managed the infrastructure and provided daily IT support to 25 employees.",
+  internWork: "I built SABE with React and Supabase to centralize the Consulting team’s operations. The system cut sales data processing time by 60%. I also managed the infrastructure and provided daily IT support to 25 employees.",
   assistantDates: "Aug 2024 — Aug 2025",
   assistantTitle: "Administrative and Assembly Assistant",
   assistantWork: "I tracked finances and inventory, entered and corrected tax records, assembled products and checked their quality.",
@@ -90,9 +90,9 @@ export const english = {
 export const englishProjects = {
   broker: {
     category: 'Sales management',
-    description: 'I built a platform for Broker Corretora to track sales and targets. Managers get an executive dashboard, while brokers can follow real-time results on a TV in the office.',
+    description: 'I built SABE, a web app that centralized operations for Broker Corretora’s Consulting team. Managers track sales and targets on an executive dashboard, and brokers see real-time results on the office TV.',
     problem: 'Sales data was scattered across spreadsheets. The team had to enter the same information several times and send updates manually.',
-    result: 'Excel imports and automated emails cut sales data processing time by 60%. The system also sends WhatsApp alerts.'
+    result: 'SABE cut sales data processing time by 60%. The team now imports data from Excel, and the system sends automated emails and WhatsApp alerts.'
   },
   bot: {
     category: 'Customer service and automation',
