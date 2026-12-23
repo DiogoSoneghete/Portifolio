@@ -12,6 +12,7 @@ Portfólio web de **Diogo Soneghete de Almeida**, Desenvolvedor Full-Stack.
 ## 📂 Projetos em Destaque
 
 - **Broker Corretora**: Plataforma corporativa de gestão comercial ([Demo](https://brokerbkr.vercel.app/))
+- **Bot para WhatsApp** — O bot qualifica interessados em planos de saúde, responde a dúvidas com Gemini e envia um resumo ao vendedor. Configurei uma máquina virtual na Oracle Cloud para hospedar o serviço.
 - **Sistema de Backup Automático Incremental**: Backup inteligente para desktop e API Cloud (em colaboração com Eduardo Martins) ([Repositório](https://github.com/EduardoMMartins07/sistema-backup-inteligente))
 - **Sistema Avaliativo Universitário**: Plataforma web para avaliação de feiras de ciências ([Repositório](https://github.com/DiogoSoneghete/sistema_avaliativo))
 

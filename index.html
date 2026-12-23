@@ -1,44 +1,41 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="dark scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- SEO & Metadados -->
-  <title>Diogo Soneghete de Almeida | Desenvolvedor Full-Stack & TI</title>
-  <meta name="description" content="Portfólio profissional de Diogo Soneghete de Almeida, Desenvolvedor Full-Stack especialista em React, Node.js, Python, TypeScript, Supabase e Infraestrutura de TI.">
+  <title data-i18n="pageTitle">Diogo Soneghete de Almeida | Desenvolvedor Full-Stack & TI</title>
+  <meta name="description" content="Portfólio profissional de Diogo Soneghete de Almeida, Desenvolvedor Full-Stack especialista em React, Node.js, Python, TypeScript, Supabase e Infraestrutura de TI." data-en-content="Diogo Soneghete de Almeida, full-stack developer specializing in React, Node.js, Python, TypeScript, Supabase and IT infrastructure.">
   <meta name="author" content="Diogo Soneghete de Almeida">
-  <meta name="keywords" content="Desenvolvedor Full-Stack, React, TypeScript, Node.js, Python, Supabase, Tailwind CSS, Vila Velha ES, Portfólio Web">
-  <link rel="canonical" href="https://diogosoneghete.github.io/">
+  <meta name="keywords" content="Desenvolvedor Full-Stack, React, TypeScript, Node.js, Python, Supabase, Tailwind CSS, Vila Velha ES, Portfólio Web" data-en-content="Full-stack developer, React, TypeScript, Node.js, Python, Supabase, Tailwind CSS, Vila Velha, Brazil, Web portfolio">
+  <link rel="canonical" href="https://portifolio-diogo-soneghete.vercel.app/">
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://portifolio-diogo-soneghete.vercel.app/assets/images/banner-portfolio.png">
-  <meta property="og:image:alt" content="Diogo Soneghete — Desenvolvedor Full-Stack. React, TypeScript, Node.js e Python.">
-  <meta property="og:title" content="Diogo Soneghete de Almeida | Desenvolvedor Full-Stack">
-  <meta property="og:description" content="Portfólio Profissional - 60% de redução no tempo de processamento de dados comerciais com automação. Conheça meus projetos e experiência.">
-  <meta property="og:url" content="https://diogosoneghete.github.io/">
+  <meta property="og:image" content="https://portifolio-diogo-soneghete.vercel.app/assets/images/portfolio-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Diogo Soneghete — Desenvolvedor Full-Stack. React, TypeScript, Node.js e Python." data-en-content="Diogo Soneghete — Full-Stack Developer. React, TypeScript, Node.js and Python.">
+  <meta property="og:title" content="Diogo Soneghete de Almeida | Desenvolvedor Full-Stack" data-en-content="Diogo Soneghete de Almeida | Full-Stack Developer">
+  <meta property="og:description" content="Portfólio Profissional - 60% de redução no tempo de processamento de dados comerciais com automação. Conheça meus projetos e experiência." data-en-content="Diogo Soneghete de Almeida, full-stack developer specializing in React, Node.js, Python, TypeScript, Supabase and IT infrastructure.">
+  <meta property="og:url" content="https://portifolio-diogo-soneghete.vercel.app/">
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://portifolio-diogo-soneghete.vercel.app/assets/images/banner-portfolio.png">
-  <meta name="twitter:image:alt" content="Diogo Soneghete — Desenvolvedor Full-Stack. React, TypeScript, Node.js e Python.">
-  <meta name="twitter:title" content="Diogo Soneghete de Almeida | Desenvolvedor Full-Stack">
-  <meta name="twitter:description" content="Portfólio Profissional com foco em React, Node.js, Python e Soluções Web de Alta Performance.">
+  <meta name="twitter:image" content="https://portifolio-diogo-soneghete.vercel.app/assets/images/portfolio-social.jpg">
+  <meta name="twitter:image:alt" content="Diogo Soneghete — Desenvolvedor Full-Stack. React, TypeScript, Node.js e Python." data-en-content="Diogo Soneghete — Full-Stack Developer. React, TypeScript, Node.js and Python.">
+  <meta name="twitter:title" content="Diogo Soneghete de Almeida | Desenvolvedor Full-Stack" data-en-content="Diogo Soneghete de Almeida | Full-Stack Developer">
+  <meta name="twitter:description" content="Portfólio Profissional com foco em React, Node.js, Python e Soluções Web de Alta Performance." data-en-content="Diogo Soneghete de Almeida, full-stack developer specializing in React, Node.js, Python, TypeScript, Supabase and IT infrastructure.">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
-
-  <!-- Google Fonts (Inter & Outfit) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Devicon (Ícones oficiais de tecnologias) -->
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
-  <!-- Custom Styles (Tailwind CSS compilado via Vite + PostCSS) -->
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      document.documentElement.classList.toggle('dark', localStorage.getItem('color-theme') === 'dark')
+    } catch {}
+  </script>
   <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./script.js"></script>
 
   <!-- Dados Estruturados Schema.org (Person) -->
   <script type="application/ld+json">
@@ -47,7 +44,7 @@
     "@type": "Person",
     "name": "Diogo Soneghete de Almeida",
     "jobTitle": "Desenvolvedor Full-Stack",
-    "url": "https://diogosoneghete.github.io/",
+    "url": "https://portifolio-diogo-soneghete.vercel.app/",
     "sameAs": [
       "https://github.com/DiogoSoneghete",
       "https://www.linkedin.com/in/diogo-soneghete/"
@@ -63,1541 +60,378 @@
   }
   </script>
 </head>
-<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 transition-colors duration-300 min-h-screen flex flex-col antialiased selection:bg-cyan-500 selection:text-white">
+<body>
+  <a class="skip" href="#main-content"><span data-i18n="skip">Pular para o conteúdo principal</span></a>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M10 3c1 7 2 8 8 9-6 1-7 2-8 9-1-7-2-8-8-9 6-1 7-2 8-9Zm9-2v6m-3-3h6m-3 13v4m-2-2h4"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
+    <symbol id="i-workflow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="M6.5 10v4a3.5 3.5 0 0 0 3.5 3.5h4M17.5 14v-4A3.5 3.5 0 0 0 14 6.5h-4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5q0-2-2-2H5q-2 0-2 2v8q0 2 2 2"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.65 1.65 0 0 0-1.66 1.65c0 .91.74 1.65 1.66 1.65 1.03 0 1.66-.74 1.66-1.65.01-.91-.63-1.65-1.66-1.65z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></symbol>
+  </svg>
 
-  <!-- Link de Acessibilidade: Pular para Conteúdo Principal -->
-  <a href="#main-content" class="skip-link fixed top-2 left-2 z-50 bg-cyan-600 text-white px-4 py-2 rounded-lg font-medium shadow-lg transform -translate-y-20 focus:translate-y-0 transition-transform">
-    Pular para o conteúdo principal
-  </a>
-
-  <!-- ==================== CABEÇALHO / HEADER ==================== -->
-  <header id="header" class="fixed top-0 left-0 right-0 z-40 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      
-      <!-- Logo / Nome -->
-      <a href="#home" class="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-cyan-500 rounded-lg p-1">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center text-white font-heading font-bold text-lg shadow-md group-hover:scale-105 transition-transform">
-          DS
-        </div>
-        <div class="flex flex-col">
-          <span class="font-heading font-bold text-lg text-slate-900 dark:text-white leading-tight group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
-            Diogo Soneghete
-          </span>
-          <span class="text-xs text-slate-500 dark:text-slate-400 font-medium flex items-center gap-1.5">
-            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            Dev Full-Stack
-          </span>
-        </div>
-      </a>
-
-      <!-- Navegação Desktop -->
-      <nav class="hidden md:flex items-center gap-1 lg:gap-2 text-sm font-medium">
-        <a href="#sobre" class="nav-link px-3 py-2 rounded-lg hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-all">Sobre</a>
-        <a href="#projetos" class="nav-link px-3 py-2 rounded-lg hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-all">Projetos</a>
-        <a href="#formacao" class="nav-link px-3 py-2 rounded-lg hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-all">Formação</a>
-        <a href="#experiencia" class="nav-link px-3 py-2 rounded-lg hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-all">Experiência</a>
-        <a href="#habilidades" class="nav-link px-3 py-2 rounded-lg hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-all">Habilidades</a>
-        <a href="#contato" class="nav-link px-3 py-2 rounded-lg hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-all">Contato</a>
+  <header>
+    <div class="reading-progress" aria-hidden="true"></div>
+    <div class="wrap bar">
+      <a class="logo" href="#home" aria-label="Diogo Soneghete, início" data-en-label="Diogo Soneghete, home">&lt;<b>DS</b>/&gt;</a>
+      <nav id="navigation" aria-label="Principal" data-en-label="Main">
+        <a href="#home" aria-current="location"><span data-i18n="home">Início</span></a>
+        <a href="#projetos"><span data-i18n="projects">Projetos</span></a>
+        <a href="#sobre"><span data-i18n="about">Sobre mim</span></a>
+        <a href="#experiencia"><span data-i18n="experience">Experiência</span></a>
+        <a href="#formacao"><span data-i18n="education">Formação</span></a>
+        <a href="#habilidades"><span data-i18n="skills">Habilidades</span></a>
+        <a href="#contato"><span data-i18n="contact">Contato</span></a>
       </nav>
-
-      <!-- Ações do Header (Tema + CV + Menu Mobile) -->
-      <div class="flex items-center gap-3">
-        <!-- Alternador de Tema -->
-        <button id="theme-toggle" type="button" aria-label="Alternar tema claro e escuro" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all focus-visible:ring-2 focus-visible:ring-cyan-500">
-          <!-- Ícone Sol -->
-          <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" />
-          </svg>
-          <!-- Ícone Lua -->
-          <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
-          </svg>
+      <div class="actions">
+        <button id="language-toggle" aria-label="Mudar para inglês" data-en-label="Switch to Portuguese" title="English" data-en-title="Português">
+          <svg aria-hidden="true"><use href="#i-globe"/></svg><span>EN</span>
         </button>
-
-        <!-- Botão Currículo (Desktop) -->
-        <a href="assets/CV%20Gv%20Diogo%20Soneghete.pdf" target="_blank" rel="noopener noreferrer" id="btn-cv-header" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 hover:bg-cyan-600 dark:hover:bg-cyan-400 dark:hover:text-slate-950 transition-all shadow-sm">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-          </svg>
-          Currículo
-        </a>
-
-        <!-- Botão Menu Mobile -->
-        <button id="mobile-menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu de navegação" class="md:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 focus-visible:ring-2 focus-visible:ring-cyan-500">
-          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-          </svg>
+        <button class="icon" id="theme-toggle" aria-label="Alternar tema"><svg aria-hidden="true"><use href="#i-sun"/></svg><svg aria-hidden="true"><use href="#i-moon"/></svg></button>
+        <button class="icon" id="mobile-menu-button" aria-controls="navigation" aria-expanded="false" aria-label="Menu de navegação" data-en-label="Navigation menu">
+          <svg aria-hidden="true"><use href="#i-menu"/></svg><svg aria-hidden="true"><use href="#i-close"/></svg>
         </button>
-      </div>
-    </div>
-
-    <!-- Menu Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden md:hidden border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg px-4 pt-2 pb-6 space-y-2">
-      <a href="#sobre" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Sobre</a>
-      <a href="#projetos" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Projetos</a>
-      <a href="#formacao" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Formação</a>
-      <a href="#experiencia" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Experiência</a>
-      <a href="#habilidades" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Habilidades</a>
-      <a href="#contato" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Contato</a>
-      <div class="pt-2">
-        <a href="#contato" class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold bg-cyan-600 hover:bg-cyan-500 text-white shadow-md">
-          Falar Conosco
-        </a>
       </div>
     </div>
   </header>
 
-  <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
-  <main id="main-content" class="flex-grow pt-24">
-
-    <!-- HERO SECTION -->
-    <section id="home" class="relative py-16 sm:py-24 lg:py-32 overflow-hidden">
-      <!-- Glow Background Effects -->
-      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyan-500/10 dark:bg-cyan-500/20 rounded-full blur-3xl pointer-events-none"></div>
-      <div class="absolute top-1/3 right-10 w-80 h-80 bg-indigo-500/10 dark:bg-indigo-500/20 rounded-full blur-3xl pointer-events-none"></div>
-
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="space-y-6 text-left">
-          
-          <!-- Availability Badge -->
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 text-xs sm:text-sm font-medium">
-            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            Disponível para novos projetos & oportunidades
-          </div>
-
-          <!-- Profile Container (Foto ao lado esquerdo do Nome) -->
-          <div class="flex flex-row items-center gap-4 sm:gap-6 pt-2">
-            
-            <!-- Foto de Perfil Pequena -->
-            <div class="relative w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0">
-              <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 via-teal-400 to-indigo-600 rounded-2xl blur-md opacity-70"></div>
-              <div class="relative w-full h-full rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md">
-                <img 
-                  src="assets/images/foto-perfil.jpg" 
-                  alt="Foto profissional de Diogo Soneghete de Almeida"
-                  loading="eager"
-                  width="120"
-                  height="120"
-                  class="w-full h-full object-cover object-center"
-                  onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Diogo+Soneghete&size=120&background=0284c7&color=ffffff';"
-                >
-              </div>
-            </div>
-
-            <!-- Nome & Subtítulo -->
-            <div class="space-y-1">
-              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
-                Diogo Soneghete
-              </h1>
-              <p class="text-base sm:text-lg font-semibold bg-gradient-to-r from-cyan-500 via-teal-400 to-indigo-500 bg-clip-text text-transparent">
-                Desenvolvedor Full-Stack
-              </p>
-            </div>
-            
-          </div>
-
-          <!-- Short Bio -->
-          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl">
-            Desenvolvedor com forte atuação no ecossistema web e nativo moderno, com gerenciamento de infraestrutura de TI. Focado na criação de aplicações ágeis, escaláveis e eficientes.
-          </p>
-
-          <!-- Location & Contract Info -->
-          <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400 pt-1">
-            <span class="flex items-center gap-1.5">
-              <svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-              </svg>
-              Vila Velha - ES, Brasil
-            </span>
-            <span class="text-slate-300 dark:text-slate-700">•</span>
-            <span class="flex items-center gap-1.5">
-              <svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-              </svg>
-              CLT, PJ, Contratos e Freelance
-            </span>
-          </div>
-
-          <!-- Hero Action Buttons -->
-          <div class="flex flex-wrap items-center gap-4 pt-2">
-            <a href="#projetos" class="px-6 py-3.5 rounded-xl font-semibold bg-cyan-600 hover:bg-cyan-500 text-white shadow-lg shadow-cyan-500/25 transition-all transform hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-cyan-500">
-              Ver Projetos
-            </a>
-            <a href="#contato" class="px-6 py-3.5 rounded-xl font-semibold bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-100 hover:bg-slate-300 dark:hover:bg-slate-700 transition-all focus-visible:ring-2 focus-visible:ring-cyan-500">
-              Entrar em Contato
-            </a>
-            <a href="assets/CV%20Gv%20Diogo%20Soneghete.pdf" target="_blank" rel="noopener noreferrer" class="px-4 py-3.5 rounded-xl font-semibold border border-slate-300 dark:border-slate-700 hover:border-cyan-500 text-slate-700 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all flex items-center gap-2">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-              </svg>
-              Abrir Currículo
-            </a>
-          </div>
-
-          <!-- Social Links -->
-          <div class="flex items-center gap-3.5 pt-1">
-            <a href="https://github.com/DiogoSoneghete" target="_blank" rel="noopener noreferrer" title="Perfil no GitHub" aria-label="Acessar Perfil do GitHub de Diogo Soneghete" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-cyan-500 dark:hover:text-cyan-400 hover:border-cyan-500 transition-all hover:scale-105">
-              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-              </svg>
-            </a>
-            <a href="https://www.linkedin.com/in/diogo-soneghete/" target="_blank" rel="noopener noreferrer" title="Perfil no LinkedIn" aria-label="Acessar Perfil do LinkedIn de Diogo Soneghete" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-cyan-500 dark:hover:text-cyan-400 hover:border-cyan-500 transition-all hover:scale-105">
-              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.65 1.65 0 0 0-1.66 1.65c0 .91.74 1.65 1.66 1.65 1.03 0 1.66-.74 1.66-1.65.01-.91-.63-1.65-1.66-1.65z"/>
-              </svg>
-            </a>
-            <a href="https://wa.me/5527988495578?text=Ol%C3%A1%20Diogo,%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer" title="Conversar no WhatsApp" aria-label="Conversar pelo WhatsApp com Diogo Soneghete" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-emerald-500 dark:hover:text-emerald-400 hover:border-emerald-500 transition-all hover:scale-105">
-              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-              </svg>
-            </a>
-            <button type="button" onclick="copyEmailToClipboard()" title="Copiar e-mail: diogosonegueti@gmail.com" aria-label="Copiar E-mail de Diogo Soneghete" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-cyan-500 dark:hover:text-cyan-400 hover:border-cyan-500 transition-all hover:scale-105">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-              </svg>
+  <main id="main-content">
+    <section id="home" aria-labelledby="hero-name">
+      <div class="hero-stage">
+        <div class="scene" aria-hidden="true"><canvas width="1923" height="818"></canvas></div>
+        <div class="hero-meta">
+          <span class="availability" data-i18n="available">Disponível para oportunidades</span>
+          <span><span class="edition"><span data-i18n="portfolio">Portfólio</span> &mdash; <span class="portfolio-year"></span> · </span>Vila Velha, ES</span>
+        </div>
+        <h1 id="hero-name">
+          <span class="sr-only">Diogo Soneghete</span>
+          <svg class="name-wide" viewBox="0 0 1500 170" aria-hidden="true">
+            <text x="0" y="151" textLength="590" lengthAdjust="spacingAndGlyphs">DIOGO</text>
+            <text x="721" y="151" textLength="779" lengthAdjust="spacingAndGlyphs">SONEGHETE</text>
+          </svg>
+          <svg class="name-stacked" viewBox="0 0 600 198" aria-hidden="true">
+            <text x="130" y="94" textLength="340" lengthAdjust="spacingAndGlyphs">DIOGO</text>
+            <text x="0" y="193" textLength="600" lengthAdjust="spacingAndGlyphs">SONEGHETE</text>
+          </svg>
+        </h1>
+        <img class="hero-photo" src="./assets/images/diogo-home.webp" width="1024" height="1536" fetchpriority="high" alt="">
+        <div class="hero-copy">
+          <p class="headline">Software, <em data-i18n="aiShort">IA</em> <span>&amp;</span><br><span data-i18n="automationShort">automação.</span></p>
+          <div class="role-line">
+            <p class="role"><span class="sr-only" data-i18n="role">Desenvolvedor Full-Stack</span><span id="typed-role" aria-hidden="true">Desenvolvedor Full-Stack</span></p>
+            <button id="pause-hero" hidden aria-label="Pausar animações da apresentação">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor" stroke="none"/></svg>
             </button>
           </div>
-          
+          <p class="summary" data-i18n="intro">Crio aplicações web e automatizo processos para simplificar o dia a dia das equipes.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- SOBRE MIM SECTION -->
-    <section id="sobre" class="py-20 bg-slate-100/60 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800/80">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <!-- Section Header -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-          <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-cyan-600 dark:text-cyan-400 uppercase">
-            Sobre Mim
-          </h2>
-          <p class="mt-2 text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white">
-            Engenharia de Software com Foco em Resultados Reais
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
-          <!-- Text -->
-          <div class="lg:col-span-7 space-y-4 text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
-            <p>
-              Sou graduado em <strong class="text-slate-900 dark:text-white font-semibold">Ciência da Computação</strong> pela Universidade Vila Velha (UVV) e desenvolvedor <strong class="text-slate-900 dark:text-white font-semibold">Full-Stack</strong>, com experiência na criação de aplicações web, sistemas internos e automação de processos.
-            </p>
-            <p>
-              Em minha trajetória recente na <strong class="text-slate-900 dark:text-white font-semibold">Broker Corretora</strong>, atuei com grande autonomia na área de tecnologia, participando desde o entendimento das necessidades da empresa até a criação de soluções que automatizaram rotinas administrativas, integraram planilhas e contribuíram para o desempenho comercial da equipe.
-            </p>
-            <p>
-              Tenho experiência com desenvolvimento web, automação e bancos de dados, utilizando tecnologias como <strong class="text-slate-900 dark:text-white font-semibold">React, TypeScript, Node.js, Python e SQL</strong>, entre outras.
-            </p>
-            <p>
-              Gosto de entender problemas, encontrar soluções práticas e transformar processos complexos em sistemas mais eficientes. Estou sempre buscando evoluir tecnicamente e criar soluções que gerem resultados reais.
-            </p>
-          </div>
-
-          <!-- Highlight Cards / Metrics -->
-          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            
-            <!-- Highlight Card 1 (Requested Quote) -->
-            <div class="sm:col-span-2 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:border-cyan-500 transition-all">
-              <div class="flex items-center gap-3 text-cyan-500 mb-2">
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-                <span class="text-3xl font-heading font-extrabold text-slate-900 dark:text-white">60%</span>
-              </div>
-              <p class="text-sm sm:text-base font-medium text-slate-800 dark:text-slate-200">
-                🚀 60% de redução no tempo de processamento de dados comerciais com automação.
-              </p>
-            </div>
-
-            <!-- Highlight Card 2 -->
-            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:border-cyan-500 transition-all">
-              <div class="text-3xl font-heading font-extrabold text-cyan-600 dark:text-cyan-400 mb-1">
-                25+
-              </div>
-              <div class="text-sm font-semibold text-slate-900 dark:text-white">Colaboradores Suportados</div>
-              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Infraestrutura e sistemas internos de TI</div>
-            </div>
-
-            <!-- Highlight Card 3 -->
-            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:border-cyan-500 transition-all">
-              <div class="text-3xl font-heading font-extrabold text-cyan-600 dark:text-cyan-400 mb-1">
-                3+
-              </div>
-              <div class="text-sm font-semibold text-slate-900 dark:text-white">Sistemas Chave</div>
-              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Gestão Comercial, Backup Incremental e Avaliações</div>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJETOS EM DESTAQUE SECTION -->
-    <section id="projetos" class="py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-12">
-          <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-cyan-600 dark:text-cyan-400 uppercase">
-            Portfólio de Código
-          </h2>
-          <p class="mt-2 text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white">
-            Projetos em Destaque
-          </p>
-        </div>
-
-        <!-- Search Bar & Filters -->
-        <div class="max-w-3xl mx-auto mb-12 space-y-4">
-          <!-- Live Search Input -->
-          <div class="relative">
-            <input 
-              type="text" 
-              id="project-search"
-              placeholder="Buscar projetos por nome, tecnologia ou palavra-chave..."
-              class="w-full px-5 py-3.5 pl-12 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 shadow-sm transition-all text-sm"
-            >
-            <svg class="w-5 h-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-            </svg>
-          </div>
-
-          <!-- Tag Filters -->
-          <div class="flex flex-wrap items-center justify-center gap-2">
-            <button type="button" data-project-filter="all" class="project-tag-btn active px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all">Todos</button>
-            <button type="button" data-project-filter="react" class="project-tag-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all">React / Web</button>
-            <button type="button" data-project-filter="python" class="project-tag-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all">Python / FastApi</button>
-            <button type="button" data-project-filter="typescript" class="project-tag-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all">TypeScript / Node</button>
-          </div>
-        </div>
-
-        <!-- Projects Grid -->
-        <div id="projects-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          
-          <!-- Project Card 1: Broker Corretora -->
-          <article data-project-id="broker" data-tags="react typescript web supabase" class="project-card flex flex-col rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:border-cyan-500/50 transition-all duration-300 overflow-hidden group">
-            
-            <!-- Card Header / Mockup Top Bar -->
-            <div class="relative bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950 p-6 sm:p-7 border-b border-slate-800 overflow-hidden">
-              <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-cyan-500/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
-              
-              <!-- Mockup Header Dots & Badge -->
-              <div class="flex justify-between items-center mb-5 z-10 relative">
-                <div class="flex items-center gap-1.5">
-                  <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                </div>
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold border border-emerald-500/30">
-                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Em Produção
-                </span>
-              </div>
-
-              <!-- Title & Category -->
-              <div class="z-10 relative">
-                <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Web Corporativo & Automação</span>
-                <h3 class="text-2xl font-heading font-extrabold text-white group-hover:text-cyan-300 transition-colors mt-1">
-                  Broker Corretora
-                </h3>
-                <p class="text-xs text-slate-300 mt-1 font-medium">Plataforma Corporativa de Gestão Comercial</p>
-              </div>
-            </div>
-
-            <!-- Card Content Body -->
-            <div class="p-6 sm:p-7 flex-grow flex flex-col justify-between space-y-5">
-              
-              <!-- Description -->
-              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Plataforma web corporativa de gestão comercial desenvolvida para centralizar a operação da corretora. Integra painel executivo para gestores, metas de corretores, métricas em tempo real para TV, automação de disparos de e-mails, importação inteligente de planilhas, disparo de alertas para whatsapp, entre outras funções internas.
-              </p>
-
-              <!-- Key Impact Callout Box -->
-              <div class="p-3.5 rounded-2xl bg-cyan-500/10 dark:bg-cyan-950/30 border border-cyan-500/20 space-y-2">
-                <div class="flex items-start gap-2 text-xs font-bold text-cyan-700 dark:text-cyan-300">
-                  <span class="text-base leading-none">🚀</span>
-                  <span><strong>60% de redução</strong> no tempo de processamento de dados comerciais com automação.</span>
-                </div>
-                <div class="text-[11px] text-slate-600 dark:text-slate-400 pl-6">
-                  • Disparos de e-mails em massa automatizados & importação inteligente de planilhas Excel.
-                </div>
-              </div>
-
-              <!-- Tech Stack Badges with Devicons -->
-              <div class="space-y-2">
-                <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">Tecnologias Utilizadas</span>
-                <div class="flex flex-wrap gap-1.5">
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-react-original colored text-sm"></i> React 18
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-typescript-plain colored text-sm"></i> TypeScript
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-supabase-plain colored text-sm"></i> Supabase
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-tailwindcss-original colored text-sm"></i> Tailwind
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-vitejs-plain colored text-sm"></i> Vite 7
-                  </span>
-                </div>
-              </div>
-
-              <!-- Action Buttons -->
-              <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
-                <button 
-                  type="button" 
-                  onclick="openProjectModal('broker')" 
-                  class="px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all flex items-center gap-1.5"
-                >
-                  <span>Ver Detalhes</span>
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                  </svg>
-                </button>
-                <a 
-                  href="https://brokerbkr.vercel.app/" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  class="px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm shadow-cyan-600/20"
-                >
-                  <span>Abrir App</span>
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                </a>
-              </div>
-
-            </div>
-
-          </article>
-
-          <!-- Project Card 2: Backup Incremental -->
-          <article data-project-id="backup" data-tags="python fastapi desktop security" class="project-card flex flex-col rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:border-indigo-500/50 transition-all duration-300 overflow-hidden group">
-            
-            <!-- Card Header / Mockup Top Bar -->
-            <div class="relative bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 p-6 sm:p-7 border-b border-slate-800 overflow-hidden">
-              <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-indigo-500/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
-              
-              <!-- Mockup Header Dots & Badge -->
-              <div class="flex justify-between items-center mb-5 z-10 relative">
-                <div class="flex items-center gap-1.5">
-                  <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                </div>
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-300 text-xs font-semibold border border-indigo-500/30">
-                  <span>🔒</span> Desktop & Cloud Security
-                </span>
-              </div>
-
-              <!-- Title & Category -->
-              <div class="z-10 relative">
-                <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Desktop, REST & Cloud API</span>
-                <h3 class="text-2xl font-heading font-extrabold text-white group-hover:text-indigo-300 transition-colors mt-1">
-                  Backup Automático
-                </h3>
-                <p class="text-xs text-slate-300 mt-1 font-medium">Sistema Incremental Inteligente com AWS S3</p>
-              </div>
-            </div>
-
-            <!-- Card Content Body -->
-            <div class="p-6 sm:p-7 flex-grow flex flex-col justify-between space-y-5">
-              
-              <!-- Description -->
-              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Sistema de backup automático desenvolvido para proteger dados contra falhas, exclusões e ransomware. Utiliza backups incrementais para otimizar o armazenamento, criptografia para garantir a segurança dos arquivos e AWS S3 para armazenamento em nuvem.
-              </p>
-
-              <!-- Key Impact Callout Box -->
-              <div class="p-3.5 rounded-2xl bg-indigo-500/10 dark:bg-indigo-950/30 border border-indigo-500/20 space-y-2">
-                <div class="flex items-start gap-2 text-xs font-bold text-indigo-700 dark:text-indigo-300">
-                  <span class="text-base leading-none">🛡️</span>
-                  <span><strong>Automação de backups incrementais</strong> com criptografia de ponta a ponta.</span>
-                </div>
-                <div class="text-[11px] text-slate-600 dark:text-slate-400 pl-6">
-                  • Sincronização segura com AWS S3, logs de auditoria e restauração instantânea.
-                </div>
-              </div>
-
-              <!-- Tech Stack Badges with Devicons -->
-              <div class="space-y-2">
-                <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">Tecnologias Utilizadas</span>
-                <div class="flex flex-wrap gap-1.5">
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-python-plain colored text-sm"></i> Python
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-fastapi-plain colored text-sm"></i> FastAPI
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-docker-plain colored text-sm"></i> Docker
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-amazonwebservices-plain-wordmark colored text-sm"></i> AWS S3
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-postgresql-plain colored text-sm"></i> PostgreSQL
-                  </span>
-                </div>
-              </div>
-
-              <!-- Action Buttons -->
-              <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
-                <button 
-                  type="button" 
-                  onclick="openProjectModal('backup')" 
-                  class="px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all flex items-center gap-1.5"
-                >
-                  <span>Ver Detalhes</span>
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                  </svg>
-                </button>
-                <a 
-                  href="https://github.com/EduardoMMartins07/sistema-backup-inteligente" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  title="Projeto em co-autoria com Eduardo Martins"
-                  class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm shadow-indigo-600/20"
-                >
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                  <span>Ver no GitHub</span>
-                </a>
-              </div>
-
-            </div>
-
-          </article>
-
-          <!-- Project Card 3: Sistema Avaliativo -->
-          <article data-project-id="avaliativo" data-tags="typescript node web sql" class="project-card flex flex-col rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:border-teal-500/50 transition-all duration-300 overflow-hidden group">
-            
-            <!-- Card Header / Mockup Top Bar -->
-            <div class="relative bg-gradient-to-br from-slate-900 via-slate-900 to-teal-950 p-6 sm:p-7 border-b border-slate-800 overflow-hidden">
-              <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-teal-500/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
-              
-              <!-- Mockup Header Dots & Badge -->
-              <div class="flex justify-between items-center mb-5 z-10 relative">
-                <div class="flex items-center gap-1.5">
-                  <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                </div>
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-500/10 text-teal-300 text-xs font-semibold border border-teal-500/30">
-                  <span>📊</span> Gestão & Avaliação
-                </span>
-              </div>
-
-              <!-- Title & Category -->
-              <div class="z-10 relative">
-                <span class="text-xs font-bold uppercase tracking-wider text-teal-400">Arquitetura MVC & Full-Stack</span>
-                <h3 class="text-2xl font-heading font-extrabold text-white group-hover:text-teal-300 transition-colors mt-1">
-                  Sistema Avaliativo
-                </h3>
-                <p class="text-xs text-slate-300 mt-1 font-medium">Plataforma Acadêmica para Feira de Ciências</p>
-              </div>
-            </div>
-
-            <!-- Card Content Body -->
-            <div class="p-6 sm:p-7 flex-grow flex flex-col justify-between space-y-5">
-              
-              <!-- Description -->
-              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Digitalizou 100% das fichas de avaliação de projetos universitários, calculando notas e classificações automaticamente com perfis distintos para administradores e avaliadores.
-              </p>
-
-              <!-- Key Impact Callout Box -->
-              <div class="p-3.5 rounded-2xl bg-teal-500/10 dark:bg-teal-950/30 border border-teal-500/20 space-y-2">
-                <div class="flex items-start gap-2 text-xs font-bold text-teal-700 dark:text-teal-300">
-                  <span class="text-base leading-none">🏆</span>
-                  <span><strong>Apuração instantânea de notas</strong> e eliminação total de erros manuais de cálculo.</span>
-                </div>
-                <div class="text-[11px] text-slate-600 dark:text-slate-400 pl-6">
-                  • Autenticação com sessão segura, rotas protegidas e relatórios em tempo real.
-                </div>
-              </div>
-
-              <!-- Tech Stack Badges with Devicons -->
-              <div class="space-y-2">
-                <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">Tecnologias Utilizadas</span>
-                <div class="flex flex-wrap gap-1.5">
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-typescript-plain colored text-sm"></i> TypeScript
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-nodejs-plain colored text-sm"></i> Node.js
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-javascript-plain colored text-sm"></i> Express API
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-postgresql-plain colored text-sm"></i> SQL
-                  </span>
-                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    <i class="devicon-git-plain colored text-sm"></i> Git
-                  </span>
-                </div>
-              </div>
-
-              <!-- Action Buttons -->
-              <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
-                <button 
-                  type="button" 
-                  onclick="openProjectModal('avaliativo')" 
-                  class="px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all flex items-center gap-1.5"
-                >
-                  <span>Ver Detalhes</span>
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                  </svg>
-                </button>
-                <a 
-                  href="https://github.com/DiogoSoneghete/sistema_avaliativo" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm shadow-teal-600/20"
-                >
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                  <span>Ver no GitHub</span>
-                </a>
-              </div>
-
-            </div>
-
-          </article>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- FORMAÇÃO ACADÊMICA & CURSOS SECTION -->
-    <section id="formacao" class="py-20 bg-slate-100/60 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800/80">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16">
-          <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-cyan-600 dark:text-cyan-400 uppercase">
-            Qualificação
-          </h2>
-          <p class="mt-2 text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white">
-            Formação & Certificações
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-          
-          <!-- Graduation (Col 6) -->
-          <div class="lg:col-span-6 p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md">
-            <div class="flex items-center gap-4 mb-6">
-              <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center text-2xl font-bold">
-                🎓
-              </div>
-              <div>
-                <span class="text-xs font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wide">Graduação Bacharelado</span>
-                <h3 class="text-2xl font-heading font-bold text-slate-900 dark:text-white">Ciências da Computação</h3>
-              </div>
-            </div>
-            <p class="text-base font-semibold text-slate-800 dark:text-slate-200">
-              Universidade Vila Velha (UVV)
-            </p>
-            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
-              Período: 02/2022 - 07/2026 (Em andamento)
-            </p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-4 leading-relaxed">
-              Formação com foco em algoritmos, arquitetura de computadores, engenharia de software, sistemas distribuídos e banco de dados.
-            </p>
-          </div>
-
-          <!-- Certifications (Col 6) -->
-          <div class="lg:col-span-6 p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md">
-            <div class="flex items-center gap-4 mb-6">
-              <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center text-2xl font-bold">
-                📜
-              </div>
-              <div>
-                <span class="text-xs font-semibold text-indigo-500 uppercase tracking-wide">Capacitação Técnica</span>
-                <h3 class="text-2xl font-heading font-bold text-slate-900 dark:text-white">Cursos & Certificados Cisco</h3>
-              </div>
-            </div>
-
-            <div class="space-y-4">
-              <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex items-start gap-3">
-                <span class="text-cyan-500 mt-1">✔</span>
-                <div>
-                  <h4 class="font-bold text-slate-900 dark:text-white text-sm">IT Essentials - Cisco</h4>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Fundamentos de hardware, software, manutenção e suporte de TI.</p>
-                </div>
-              </div>
-
-              <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex items-start gap-3">
-                <span class="text-cyan-500 mt-1">✔</span>
-                <div>
-                  <h4 class="font-bold text-slate-900 dark:text-white text-sm">Introdução a Redes - Cisco</h4>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Arquitetura de redes de computadores, protocolos IP e roteamento.</p>
-                </div>
-              </div>
-
-              <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex items-start gap-3">
-                <span class="text-cyan-500 mt-1">✔</span>
-                <div>
-                  <h4 class="font-bold text-slate-900 dark:text-white text-sm">Network Security - Cisco</h4>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Práticas fundamentais de segurança em redes de comunicação.</p>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIÊNCIA PROFISSIONAL SECTION -->
-    <section id="experiencia" class="py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16">
-          <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-cyan-600 dark:text-cyan-400 uppercase">
-            Trajetória
-          </h2>
-          <p class="mt-2 text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white">
-            Experiência Profissional
-          </p>
-        </div>
-
-        <!-- Timeline Container -->
-        <div class="relative max-w-4xl mx-auto space-y-8 before:absolute before:inset-0 before:left-4 md:before:left-1/2 before:-ml-px before:h-full before:w-0.5 before:bg-slate-200 dark:before:bg-slate-800">
-          
-          <!-- Experiência atual: Desenvolvedor Full-Stack Júnior -->
-          <div class="relative flex items-center md:justify-between group">
-            <div class="hidden md:block md:w-[45%]"></div>
-
-            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-cyan-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform z-10">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-              </svg>
-            </div>
-
-            <div class="ml-12 md:ml-0 md:w-[45%] p-6 rounded-2xl bg-white dark:bg-slate-900 border border-cyan-500/40 shadow-md group-hover:border-cyan-500 transition-all">
-              <span class="inline-block px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 text-xs font-semibold mb-2">
-                Junho 2026 – Atual
-              </span>
-              <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">Desenvolvedor Full-Stack Júnior</h3>
-              <p class="text-sm font-semibold text-cyan-600 dark:text-cyan-400">Broker Corretora</p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300">
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 mt-1">•</span>
-                  <span>Liderança técnica da área de tecnologia, com autonomia na definição de prioridades, arquitetura e prazos.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 mt-1">•</span>
-                  <span>Reestruturação de partes do sistema de gestão comercial para suportar novas integrações e maior volume de dados, mantendo a estabilidade das operações.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 mt-1">•</span>
-                  <span>Implementação de rotinas de backup e boas práticas de deploy com Git e Docker, reduzindo riscos de falhas e retrabalho.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 mt-1">•</span>
-                  <span>Mapeamento de gargalos operacionais junto às áreas de negócio e proposição de soluções técnicas sob medida.</span>
-                </li>
-              </ul>
-
-              <div class="flex flex-wrap gap-1.5 mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Git</span>
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Docker</span>
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Backup</span>
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Arquitetura de Sistemas</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Experiência anterior: Estágio na Broker Corretora -->
-          <div class="relative flex items-center md:justify-between group">
-            
-            <!-- Icon on line -->
-            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-cyan-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform z-10">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-              </svg>
-            </div>
-
-            <!-- Content Box -->
-            <div class="ml-12 md:ml-0 md:w-[45%] p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md group-hover:border-cyan-500 transition-all">
-              <span class="inline-block px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 text-xs font-semibold mb-2">
-                Outubro 2025 – Junho 2026 (8 meses)
-              </span>
-              <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">Estágio em Tecnologia e Desenvolvimento</h3>
-              <p class="text-sm font-semibold text-cyan-600 dark:text-cyan-400">Broker Corretora</p>
-              
-              <ul class="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300">
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 mt-1">•</span>
-                  <span>Estagiário Full-Stack e <strong class="text-slate-800 dark:text-slate-100">único responsável pela área de TI</strong>, administrando a infraestrutura e prestando suporte diário para 25 colaboradores.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 mt-1">•</span>
-                  <span>Desenvolvimento do sistema de gestão comercial (React + Supabase), com disparo de e-mails em massa e integração com Excel.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 font-bold mt-1">•</span>
-                  <span class="font-semibold text-slate-800 dark:text-slate-100">🚀 60% de redução no tempo de processamento de dados comerciais com automação.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-cyan-500 mt-1">•</span>
-                  <span>Criação de painéis em tempo real com gamificação, alavancando o engajamento e as vendas finais da equipe de corretores.</span>
-                </li>
-              </ul>
-
-              <!-- Tech Badges -->
-              <div class="flex flex-wrap gap-1.5 mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">React</span>
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Supabase</span>
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">TypeScript</span>
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Tailwind</span>
-                <span class="px-2 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Infraestrutura TI</span>
-              </div>
-            </div>
-
-            <!-- Empty Div for Desktop Alignment -->
-            <div class="hidden md:block md:w-[45%]"></div>
-          </div>
-
-          <!-- Experience 2 (I See Ótica) -->
-          <div class="relative flex items-center md:justify-between group">
-            
-            <div class="hidden md:block md:w-[45%]"></div>
-
-            <!-- Icon on line -->
-            <div class="absolute left-4 md:left-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-slate-700 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform z-10">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
-              </svg>
-            </div>
-
-            <!-- Content Box -->
-            <div class="ml-12 md:ml-0 md:w-[45%] p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md group-hover:border-cyan-500 transition-all">
-              <span class="inline-block px-3 py-1 rounded-full bg-slate-500/10 text-slate-600 dark:text-slate-400 text-xs font-semibold mb-2">
-                Agosto 2024 – Agosto 2025 (1 ano)
-              </span>
-              <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">Auxiliar em Administração e Montagem</h3>
-              <p class="text-sm font-semibold text-slate-500 dark:text-slate-400">I See Ótica</p>
-              
-              <ul class="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300">
-                <li class="flex items-start gap-2">
-                  <span class="text-slate-400 mt-1">•</span>
-                  <span>Atuação direta em rotinas administrativas, controle financeiro rigoroso e gestão de estoque.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-slate-400 mt-1">•</span>
-                  <span>Realização de lançamentos e correções fiscais administrativas.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-slate-400 mt-1">•</span>
-                  <span>Montagem e controle de qualidade de produtos finais.</span>
-                </li>
-              </ul>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- HABILIDADES & TECNOLOGIAS SECTION -->
-    <section id="habilidades" class="py-20 bg-slate-100/60 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800/80">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-14">
-          <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-cyan-600 dark:text-cyan-400 uppercase">
-            Stack Tecnológica
-          </h2>
-          <p class="mt-2 text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white">
-            Habilidades & Ferramentas
-          </p>
-          <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-400">
-            Tecnologias e ecossistemas aplicados em projetos de produção e alta performance.
-          </p>
-        </div>
-
-        <!-- Categorized Skills Grid -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          
-          <!-- Category 1: Front-End -->
-          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-cyan-500/50 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-3.5 mb-5 pb-4 border-b border-slate-100 dark:border-slate-800">
-                <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                  </svg>
-                </div>
-                <div>
-                  <h3 class="text-lg font-heading font-bold text-slate-900 dark:text-white">Front-End Development</h3>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Interfaces reativas, dinâmicas e acessíveis</p>
-                </div>
-              </div>
-              
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-cyan-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-react-original colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">React 18</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-cyan-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-typescript-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">TypeScript</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-cyan-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-javascript-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">JavaScript</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-cyan-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-tailwindcss-original colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Tailwind CSS</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-cyan-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-vitejs-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Vite 7</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-cyan-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-html5-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">HTML5 / CSS3</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 2: Back-End -->
-          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-cyan-500/50 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-3.5 mb-5 pb-4 border-b border-slate-100 dark:border-slate-800">
-                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/>
-                  </svg>
-                </div>
-                <div>
-                  <h3 class="text-lg font-heading font-bold text-slate-900 dark:text-white">Back-End & APIs</h3>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Servidores, microsserviços e integração REST</p>
-                </div>
-              </div>
-              
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-emerald-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-nodejs-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Node.js</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-emerald-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-python-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Python</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-emerald-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-fastapi-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">FastAPI</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-emerald-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-java-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Java</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-emerald-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-spring-original colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Spring Boot</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-emerald-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-csharp-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">C#</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 3: Database & Cloud/DevOps -->
-          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-cyan-500/50 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-3.5 mb-5 pb-4 border-b border-slate-100 dark:border-slate-800">
-                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/>
-                  </svg>
-                </div>
-                <div>
-                  <h3 class="text-lg font-heading font-bold text-slate-900 dark:text-white">Bancos de Dados & DevOps</h3>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Persistência, cloud e infraestrutura</p>
-                </div>
-              </div>
-              
-              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-supabase-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Supabase</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-postgresql-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Postgres</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-mysql-original colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">MySQL</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-sqlite-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">SQLite</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-docker-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Docker</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-amazonwebservices-plain-wordmark colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">AWS S3</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-linux-plain text-2xl text-slate-700 dark:text-slate-300 group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Linux / TI</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-indigo-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <i class="devicon-git-plain colored text-2xl group-hover:scale-110 transition-transform shrink-0"></i>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Git / GitHub</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 4: AI & Metodologias -->
-          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-cyan-500/50 hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-3.5 mb-5 pb-4 border-b border-slate-100 dark:border-slate-800">
-                <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                  </svg>
-                </div>
-                <div>
-                  <h3 class="text-lg font-heading font-bold text-slate-900 dark:text-white">IA Generativa & Automação</h3>
-                  <p class="text-xs text-slate-500 dark:text-slate-400">Produtividade avançada e agentes inteligentes</p>
-                </div>
-              </div>
-              
-              <div class="grid grid-cols-2 sm:grid-cols-2 gap-3">
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-purple-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <span class="text-2xl group-hover:scale-110 transition-transform shrink-0">✨</span>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">IA Generativa</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-purple-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <span class="text-2xl group-hover:scale-110 transition-transform shrink-0">🤖</span>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">LLMs (GPT/Claude)</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-purple-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <span class="text-2xl group-hover:scale-110 transition-transform shrink-0">💡</span>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Engenharia de Prompt</span>
-                </div>
-                <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/60 hover:border-purple-500/50 hover:bg-white dark:hover:bg-slate-800 hover:-translate-y-0.5 transition-all group">
-                  <span class="text-2xl group-hover:scale-110 transition-transform shrink-0">⚡</span>
-                  <span class="font-semibold text-slate-800 dark:text-slate-200 text-xs sm:text-sm">Automação de Processos</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Languages Box -->
-        <div class="mt-8 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
-          <div class="flex items-center gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center shrink-0 text-xl">🌐</div>
-            <div>
-              <h3 class="font-heading font-bold text-slate-900 dark:text-white">Idiomas</h3>
-              <p class="text-xs text-slate-500 dark:text-slate-400">Comunicação multilíngue para ambientes globais</p>
-            </div>
-          </div>
-          <div class="flex flex-wrap gap-3">
-            <span class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium border border-slate-200 dark:border-slate-700/60">🇧🇷 Português (Nativo)</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium border border-slate-200 dark:border-slate-700/60">🇺🇸 Inglês (Intermediário)</span>
-            <span class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium border border-slate-200 dark:border-slate-700/60">🇪🇸 Espanhol (Básico)</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- QUALIDADES & DIFERENCIAIS SECTION -->
-    <section id="qualidades" class="py-10 sm:py-14">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-8">
-          <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-cyan-600 dark:text-cyan-400 uppercase">
-            Diferenciais & Atitude
-          </h2>
-          <p class="mt-2 text-2xl sm:text-3xl font-heading font-bold text-slate-900 dark:text-white">
-            Qualidades Profissionais
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
-          
-          <!-- Quality 1 -->
-          <div class="flex items-center gap-3.5 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/50 shadow-sm hover:shadow-md transition-all group">
-            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-              </svg>
-            </div>
-            <h3 class="text-sm sm:text-base font-heading font-bold text-slate-900 dark:text-white">Aprendizado Contínuo</h3>
-          </div>
-
-          <!-- Quality 2 -->
-          <div class="flex items-center gap-3.5 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/50 shadow-sm hover:shadow-md transition-all group">
-            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
-              </svg>
-            </div>
-            <h3 class="text-sm sm:text-base font-heading font-bold text-slate-900 dark:text-white">Resolução de Problemas</h3>
-          </div>
-
-          <!-- Quality 3 -->
-          <div class="flex items-center gap-3.5 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/50 shadow-sm hover:shadow-md transition-all group">
-            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-              </svg>
-            </div>
-            <h3 class="text-sm sm:text-base font-heading font-bold text-slate-900 dark:text-white">Trabalho em Equipe</h3>
-          </div>
-
-          <!-- Quality 4 -->
-          <div class="flex items-center gap-3.5 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/50 shadow-sm hover:shadow-md transition-all group">
-            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-              </svg>
-            </div>
-            <h3 class="text-sm sm:text-base font-heading font-bold text-slate-900 dark:text-white">Proatividade</h3>
-          </div>
-
-          <!-- Quality 5 -->
-          <div class="flex items-center gap-3.5 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/50 shadow-sm hover:shadow-md transition-all group">
-            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 002 2h2a2 2 0 002-2z"/>
-              </svg>
-            </div>
-            <h3 class="text-sm sm:text-base font-heading font-bold text-slate-900 dark:text-white">Pensamento Analítico</h3>
-          </div>
-
-          <!-- Quality 6 -->
-          <div class="flex items-center gap-3.5 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/50 shadow-sm hover:shadow-md transition-all group">
-            <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
-              </svg>
-            </div>
-            <h3 class="text-sm sm:text-base font-heading font-bold text-slate-900 dark:text-white">Adaptabilidade</h3>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTATO SECTION -->
-    <section id="contato" class="py-20 bg-slate-100/60 dark:bg-slate-900/40 border-t border-slate-200 dark:border-slate-800/80">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16">
-          <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-cyan-600 dark:text-cyan-400 uppercase">
-            Vamos Conversar
-          </h2>
-          <p class="mt-2 text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white">
-            Entre em Contato
-          </p>
-          <p class="mt-3 text-base text-slate-600 dark:text-slate-400">
-            Estou disponível para novos projetos web, oportunidades de trabalho e parcerias.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start max-w-6xl mx-auto">
-          
-          <!-- Left Column: Direct Contact Info -->
-          <div class="lg:col-span-5 space-y-4">
-            
-            <div class="p-6 sm:p-7 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md space-y-4">
-              <h3 class="text-lg font-heading font-bold text-slate-900 dark:text-white pb-3 border-b border-slate-100 dark:border-slate-800">
-                Canais Diretos
-              </h3>
-
-              <!-- Email Card -->
-              <div class="flex flex-col gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 hover:border-cyan-500/50 transition-all">
-                <div class="flex items-center gap-3.5">
-                  <div class="w-11 h-11 rounded-xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                    </svg>
-                  </div>
-                  <div class="min-w-0 flex-1">
-                    <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">E-mail Profissional</span>
-                    <span class="text-sm sm:text-base font-bold text-slate-900 dark:text-white break-all select-all">
-                      diogosonegueti@gmail.com
-                    </span>
-                  </div>
-                </div>
-
-                <!-- Email Actions -->
-                <div class="flex items-center gap-2 pt-2 border-t border-slate-200 dark:border-slate-700/60">
-                  <button 
-                    type="button" 
-                    id="btn-copy-email"
-                    onclick="copyEmailToClipboard()"
-                    class="flex-1 py-2 px-3 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 hover:border-cyan-500 text-slate-700 dark:text-slate-200 hover:text-cyan-600 dark:hover:text-cyan-400 transition-all flex items-center justify-center gap-1.5 shadow-sm"
-                    title="Copiar e-mail"
-                  >
-                    <svg id="copy-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-                    </svg>
-                    <span id="copy-text">Copiar</span>
-                  </button>
-
-                  <a 
-                    href="https://mail.google.com/mail/?view=cm&fs=1&to=diogosonegueti@gmail.com" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    class="flex-1 py-2 px-3 rounded-xl text-xs font-semibold bg-cyan-600 hover:bg-cyan-500 text-white transition-all flex items-center justify-center gap-1.5 shadow-sm shadow-cyan-600/20"
-                    title="Abrir no Gmail Web"
-                  >
-                    <span>Abrir Gmail</span>
-                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-
-              <!-- WhatsApp Card -->
-              <a href="https://wa.me/5527988495578?text=Ol%C3%A1%20Diogo,%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 hover:border-emerald-500/50 transition-all group">
-                <div class="flex items-center gap-3.5">
-                  <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center group-hover:scale-110 transition-transform shrink-0">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">WhatsApp</span>
-                    <p class="text-sm sm:text-base font-bold text-slate-900 dark:text-white group-hover:text-emerald-500 transition-colors">
-                      (27) 988495578
-                    </p>
-                  </div>
-                </div>
-                <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 group-hover:translate-x-1 transition-transform">
-                  Conversar &rarr;
-                </span>
-              </a>
-
-              <!-- Location Card -->
-              <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800">
-                <div class="w-11 h-11 rounded-xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-                  </svg>
-                </div>
-                <div>
-                  <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">Localização</span>
-                  <p class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
-                    Vila Velha – ES, Brasil
-                  </p>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- WhatsApp Fast Button -->
-            <a href="https://wa.me/5527988495578?text=Ol%C3%A1%20Diogo,%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md shadow-emerald-600/20 transition-all text-sm">
-              <span>Chamar no WhatsApp</span>
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-              </svg>
+        <div class="hero-info">
+          <div class="hero-buttons">
+            <a class="btn contact-link" href="#contato"><span data-i18n="letsTalk">Vamos conversar</span> <svg aria-hidden="true"><use href="#i-external"/></svg></a>
+            <a class="resume-link" href="./assets/Curr%C3%ADculo%20A%20Diogo%20Soneghete.pdf" hreflang="pt-BR" download="Currículo A Diogo Soneghete.pdf" aria-label="Baixar currículo em português" data-en-label="Download résumé in Portuguese">
+              <span lang="pt-BR">Currículo PT</span><svg aria-hidden="true"><use href="#i-download"/></svg>
             </a>
-
+            <a class="resume-link" href="./assets/Diogo_Soneghete_Resume_EN.pdf" hreflang="en" download="Diogo_Soneghete_Resume_EN.pdf" aria-label="Baixar currículo em inglês" data-en-label="Download résumé in English">
+              <span lang="en">Resume EN</span><svg aria-hidden="true"><use href="#i-download"/></svg>
+            </a>
           </div>
-
-          <!-- Right Column: Interactive Direct Message Form -->
-          <div class="lg:col-span-7">
-            <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md">
-              <div class="mb-6">
-                <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
-                  Envie uma Mensagem Direta
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-                  Preencha os campos abaixo para entrar em contato diretamente comigo.
-                </p>
-              </div>
-
-              <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <!-- Name Input -->
-                  <div>
-                    <label for="contact-name" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
-                      Seu Nome *
-                    </label>
-                    <input 
-                      type="text" 
-                      id="contact-name" 
-                      name="name" 
-                      required 
-                      placeholder="Ex: Carlos Silva"
-                      class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 text-sm transition-all"
-                    >
-                  </div>
-
-                  <!-- Email Input -->
-                  <div>
-                    <label for="contact-email" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
-                      Seu E-mail *
-                    </label>
-                    <input 
-                      type="email" 
-                      id="contact-email" 
-                      name="email" 
-                      required 
-                      placeholder="Ex: carlos@empresa.com"
-                      class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 text-sm transition-all"
-                    >
-                  </div>
-                </div>
-
-                <!-- Subject Input -->
-                <div>
-                  <label for="contact-subject" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
-                    Assunto *
-                  </label>
-                  <input 
-                    type="text" 
-                    id="contact-subject" 
-                    name="subject" 
-                    required 
-                    placeholder="Ex: Oportunidade Desenvolvedor Full-Stack / Projeto Freelance"
-                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 text-sm transition-all"
-                  >
-                </div>
-
-                <!-- Message Input -->
-                <div>
-                  <label for="contact-message" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
-                    Mensagem *
-                  </label>
-                  <textarea 
-                    id="contact-message" 
-                    name="message" 
-                    rows="4" 
-                    required 
-                    placeholder="Escreva sua mensagem aqui..."
-                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 text-sm transition-all resize-none"
-                  ></textarea>
-                </div>
-
-                <!-- Action Buttons Grid -->
-                <div class="space-y-2.5 pt-2">
-                  <!-- Main Action: Send via Gmail Web -->
-                  <button 
-                    type="submit" 
-                    id="contact-submit-btn"
-                    class="w-full py-3.5 px-6 rounded-xl font-bold bg-gradient-to-r from-cyan-600 to-indigo-600 hover:from-cyan-500 hover:to-indigo-500 text-white shadow-md shadow-cyan-600/20 transition-all flex items-center justify-center gap-2 text-sm group"
-                  >
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                    </svg>
-                    <span id="submit-btn-text">Enviar Mensagem por E-mail</span>
-                    <svg id="submit-btn-icon" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                    </svg>
-                  </button>
-
-                  <!-- Secondary Quick Actions -->
-                  <div class="grid grid-cols-2 gap-2.5">
-                    <button 
-                      type="button" 
-                      onclick="sendViaWhatsApp()"
-                      class="py-2.5 px-3 rounded-xl font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/10 hover:text-emerald-500 hover:border-emerald-500/30 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition-all flex items-center justify-center gap-1.5 text-xs"
-                      title="Enviar conteúdo do formulário pelo WhatsApp"
-                    >
-                      <svg class="w-4 h-4 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-                      </svg>
-                      <span>Enviar no WhatsApp</span>
-                    </button>
-
-                    <button 
-                      type="button" 
-                      onclick="copyFormMessage()"
-                      class="py-2.5 px-3 rounded-xl font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition-all flex items-center justify-center gap-1.5 text-xs"
-                      title="Copiar mensagem formatada"
-                    >
-                      <svg class="w-4 h-4 text-cyan-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-                      </svg>
-                      <span>Copiar Mensagem</span>
-                    </button>
-                  </div>
-                </div>
-
-                <p id="form-status-msg" class="text-xs text-center text-slate-500 dark:text-slate-400 mt-2 min-h-[1rem]"></p>
-              </form>
+          <dl class="hero-facts">
+            <div><dt data-i18n="since">Em TI desde</dt><dd>2022</dd></div>
+            <div><dt data-i18n="featured">Projetos em destaque</dt><dd class="featured-count">04</dd></div>
+          </dl>
+          <div class="hero-links">
+            <div class="social">
+              <a href="https://github.com/DiogoSoneghete" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
+              <a href="https://www.linkedin.com/in/diogo-soneghete/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+              <a href="https://wa.me/5527988495578" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+              <button type="button" data-copy-email title="Copiar e-mail" data-en-title="Copy email address" aria-label="Copiar e-mail" data-en-label="Copy email address"><svg aria-hidden="true"><use href="#i-mail"/></svg></button>
             </div>
+            <a class="explore" href="#projetos"><span data-i18n="explore">Role para explorar</span><svg aria-hidden="true"><use href="#i-down"/></svg></a>
           </div>
-
         </div>
-
       </div>
     </section>
 
-  </main>
-
-  <!-- ==================== MODAL DE PROJETOS ==================== -->
-  <div 
-    id="project-modal" 
-    class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 sm:p-6 md:p-10 bg-slate-950/80 backdrop-blur-md overflow-y-auto"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modal-title"
-  >
-    <!-- Modal Box -->
-    <div class="relative w-full max-w-3xl rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden transform transition-all my-8">
-      
-      <!-- Modal Header -->
-      <div class="p-6 sm:p-8 bg-slate-100 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-800 flex items-start justify-between">
-        <div>
-          <span id="modal-category" class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 text-xs font-semibold">
-            Categoria
-          </span>
-          <h3 id="modal-title" class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 dark:text-white mt-2">
-            Título do Projeto
-          </h3>
-        </div>
-        <button 
-          type="button" 
-          onclick="closeProjectModal()"
-          aria-label="Fechar janela de detalhes do projeto"
-          class="p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-white hover:bg-slate-200 dark:hover:bg-slate-700 transition-all focus-visible:ring-2 focus-visible:ring-cyan-500"
-        >
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-          </svg>
-        </button>
-      </div>
-
-      <!-- Modal Body -->
-      <div class="p-6 sm:p-8 space-y-6 max-h-[70vh] overflow-y-auto">
-        
-        <div>
-          <h4 class="text-xs font-bold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider mb-2">Visão Geral</h4>
-          <p id="modal-description" class="text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            Descrição detalhada do projeto...
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
-            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Problema Resolvido</h4>
-            <p id="modal-problem" class="text-sm font-medium text-slate-800 dark:text-slate-200">
-              ...
-            </p>
-          </div>
-
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
-            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Resultado Obtido</h4>
-            <p id="modal-result" class="text-sm font-medium text-slate-800 dark:text-slate-200">
-              ...
-            </p>
+    <section id="projetos" class="block">
+      <div class="wrap">
+        <div class="project-head">
+          <h2 data-i18n="featured">Projetos em destaque</h2>
+          <div class="filters" role="group" aria-label="Filtrar projetos por tecnologia" data-en-label="Filter projects by technology">
+            <button data-filter="all" aria-pressed="true"><span data-i18n="all">Todos</span></button>
+            <button data-filter="react" aria-pressed="false">React</button>
+            <button data-filter="python" aria-pressed="false">Python</button>
+            <button data-filter="typescript" aria-pressed="false">TypeScript</button>
+            <button class="icon" id="search-toggle" aria-expanded="false" aria-controls="search-box" aria-label="Buscar projetos" data-en-label="Search projects"><svg aria-hidden="true"><use href="#i-search"/></svg></button>
           </div>
         </div>
+        <div id="search-box" hidden>
+          <input type="search" id="project-search" aria-label="Buscar projetos" data-en-label="Search projects" placeholder="Buscar por projeto ou tecnologia" data-en-placeholder="Search by project or technology">
+        </div>
+        <div class="cards">
+          <article class="project-card" data-project="broker">
+            <img src="./assets/images/broker.webp" width="960" height="540" alt="">
+            <div class="card-content">
+              <h3>Broker Corretora</h3>
+              <p data-i18n="broker">A automação de planilhas e e-mails reduziu em 60% o tempo de processamento dos dados comerciais.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Supabase</li></ul>
+              <div class="card-actions">
+                <button aria-haspopup="dialog" aria-label="Ver detalhes de Broker Corretora" data-en-label="View details for Broker Corretora"><span data-i18n="details">Ver detalhes</span> <svg aria-hidden="true"><use href="#i-right"/></svg></button>
+                <a href="https://brokerbkr.vercel.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="openApp">Abrir app</span> <svg aria-hidden="true"><use href="#i-external"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="bot">
+            <img src="./assets/images/bot-whatsapp.webp" width="960" height="540" alt="">
+            <div class="card-content">
+              <h3 data-i18n="botTitle">Bot para WhatsApp</h3>
+              <p data-i18n="bot">O bot qualifica interessados em planos de saúde e roda em uma VM que configurei na Oracle Cloud.</p>
+              <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>Gemini</li><li>Oracle Cloud</li></ul>
+              <div class="card-actions">
+                <button aria-haspopup="dialog" aria-label="Ver detalhes do bot para WhatsApp" data-en-label="View details for the WhatsApp bot"><span data-i18n="details">Ver detalhes</span> <svg aria-hidden="true"><use href="#i-right"/></svg></button>
+                <a href="#contato"><span data-i18n="contact">Contato</span> <svg aria-hidden="true"><use href="#i-down"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="backup">
+            <img src="./assets/images/backup.webp" width="960" height="540" alt="">
+            <div class="card-content">
+              <h3 data-i18n="backupTitle">Backup automático</h3>
+              <p data-i18n="backup">O sistema copia apenas os arquivos alterados e mantém versões criptografadas na nuvem para restauração.</p>
+              <ul class="tags"><li>Python</li><li>FastAPI</li><li>AWS S3</li></ul>
+              <div class="card-actions">
+                <button aria-haspopup="dialog" aria-label="Ver detalhes de Backup automático" data-en-label="View details for automated backups"><span data-i18n="details">Ver detalhes</span> <svg aria-hidden="true"><use href="#i-right"/></svg></button>
+                <a href="https://github.com/EduardoMMartins07/sistema-backup-inteligente" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#i-external"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="avaliacao">
+            <img src="./assets/images/avaliacao.webp" width="960" height="540" alt="">
+            <div class="card-content">
+              <h3 data-i18n="evaluationTitle">Sistema avaliativo</h3>
+              <p data-i18n="evaluation">Todas as avaliações da feira de ciências passaram do papel para a web, com notas e classificação em tempo real.</p>
+              <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>SQL</li></ul>
+              <div class="card-actions">
+                <button aria-haspopup="dialog" aria-label="Ver detalhes de Sistema avaliativo" data-en-label="View details for science fair judging"><span data-i18n="details">Ver detalhes</span> <svg aria-hidden="true"><use href="#i-right"/></svg></button>
+                <a href="https://github.com/DiogoSoneghete/sistema_avaliativo" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#i-external"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div id="no-results" hidden>
+          <p data-i18n="noResults">Nenhum projeto encontrado.</p>
+          <button class="link"><span data-i18n="clear">Limpar filtros</span></button>
+        </div>
+        <span class="sr-only" role="status" id="results"></span>
+      </div>
+    </section>
 
+    <section id="sobre" class="block tinted">
+      <div class="wrap split">
         <div>
-          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Tecnologias Utilizadas</h4>
-          <div id="modal-techs" class="flex flex-wrap gap-2">
-            <!-- Badges via JS -->
+          <h2 data-i18n="aboutMe">Sobre mim</h2>
+          <div class="profile">
+            <img src="./assets/images/diogo-soneghete.jpeg" width="1024" height="1536" alt="Diogo Soneghete de Almeida" loading="lazy">
+            <div>
+              <h3>Diogo Soneghete</h3>
+              <p data-i18n="location">Vila Velha, ES · Brasil</p>
+              <a class="link" id="profile-cv" href="./assets/Curr%C3%ADculo%20A%20Diogo%20Soneghete.pdf" target="_blank" rel="noopener noreferrer"><span data-i18n="viewResume">Abrir currículo</span> <svg aria-hidden="true"><use href="#i-external"/></svg></a>
+            </div>
           </div>
         </div>
-
+        <div class="bio">
+          <p data-i18n="bio">Gosto de acompanhar de perto como as pessoas trabalham. Foi assim que, na Broker Corretora, identifiquei tarefas repetitivas nas planilhas da equipe e as transformei em um sistema de gestão comercial.</p>
+          <p data-i18n="work">Trabalho em todas as etapas de uma aplicação, da interface ao banco de dados. Também cuido da infraestrutura de TI, das rotinas de backup e da publicação dos sistemas.</p>
+          <dl class="stats">
+            <div><dt>60%</dt><dd data-i18n="timeSaved">menos tempo para processar dados comerciais</dd></div>
+            <div><dt>25+</dt><dd data-i18n="support">colaboradores atendidos pelo suporte de TI</dd></div>
+            <div><dt id="project-count">4</dt><dd data-i18n="products">projetos em destaque neste portfólio</dd></div>
+          </dl>
+        </div>
       </div>
+    </section>
 
-      <!-- Modal Footer -->
-      <div class="p-6 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
-        <a id="modal-github-link" href="https://github.com/DiogoSoneghete" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl font-semibold bg-cyan-600 hover:bg-cyan-500 text-white transition-all text-sm flex items-center gap-2 shadow-md">
-          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          Acessar Repositório / Demo
-        </a>
-        <button 
-          type="button" 
-          onclick="closeProjectModal()"
-          class="px-5 py-2.5 rounded-xl font-semibold bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-300 dark:hover:bg-slate-600 transition-all text-sm"
-        >
-          Fechar
-        </button>
+    <section id="experiencia" class="block">
+      <div class="wrap split">
+        <h2 data-i18n="experience">Experiência</h2>
+        <div class="timeline">
+          <article>
+            <p class="date" data-i18n="currentDates">Jun 2026 — Atual</p>
+            <h3 data-i18n="currentTitle">Desenvolvedor Full-Stack Júnior</h3>
+            <strong>Broker Corretora</strong>
+            <p data-i18n="currentWork">Defino prioridades, arquitetura e prazos junto às áreas de negócio. Reestruturei o sistema comercial para novas integrações e um volume maior de dados. Também implementei rotinas de backup e organizei a publicação de versões com Git e Docker.</p>
+          </article>
+          <article>
+            <p class="date" data-i18n="internDates">Out 2025 — Jun 2026</p>
+            <h3 data-i18n="internTitle">Estágio em Tecnologia e Desenvolvimento</h3>
+            <strong>Broker Corretora</strong>
+            <p data-i18n="internWork">Desenvolvi o sistema comercial com React e Supabase. Integrei planilhas Excel, automatizei o envio de e-mails e criei painéis de metas em tempo real. Também fui responsável pela infraestrutura e pelo suporte diário a 25 colaboradores.</p>
+          </article>
+          <article>
+            <p class="date" data-i18n="assistantDates">Ago 2024 — Ago 2025</p>
+            <h3 data-i18n="assistantTitle">Auxiliar em Administração e Montagem</h3>
+            <strong>I See Ótica</strong>
+            <p data-i18n="assistantWork">Atuei no controle financeiro e de estoque, em lançamentos e correções fiscais e na montagem e no controle de qualidade dos produtos.</p>
+          </article>
+        </div>
       </div>
+    </section>
 
-    </div>
-  </div>
+    <section id="formacao" class="block tinted">
+      <div class="wrap split">
+        <h2 data-i18n="education">Formação</h2>
+        <div class="education">
+          <article>
+            <p class="date" data-i18n="studyDates">Fev 2022 — Jul 2026</p>
+            <h3 data-i18n="degree">Bacharelado em Ciência da Computação</h3>
+            <strong>Universidade Vila Velha (UVV)</strong>
+            <p data-i18n="subjects">Algoritmos, arquitetura de computadores, engenharia de software, sistemas distribuídos e bancos de dados.</p>
+          </article>
+          <article>
+            <h3 data-i18n="courses">Cursos e certificados Cisco</h3>
+            <ul>
+              <li><b>IT Essentials</b> <span data-i18n="essentials">· Hardware, software e suporte de TI</span></li>
+              <li><b data-i18n="networks">Introdução a Redes</b> <span data-i18n="protocols">· Protocolos IP e roteamento</span></li>
+              <li><b>Network Security</b> <span data-i18n="security">· Segurança em redes de computadores</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <!-- ==================== RODAPÉ / FOOTER ==================== -->
-  <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800">
-        <!-- Logo Footer -->
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center text-white font-heading font-bold text-lg">
-            DS
+    <section id="habilidades" class="block">
+      <div class="wrap">
+        <h2 data-i18n="skills">Habilidades</h2>
+        <div class="skills">
+          <div>
+            <h3>Front-end</h3>
+            <ul class="tags tech-list">
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#react"/></svg>React 18</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#typescript-icon"/></svg>TypeScript</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#javascript"/></svg>JavaScript</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#tailwindcss-icon"/></svg>Tailwind CSS</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#vitejs"/></svg>Vite 7</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#html-5"/></svg>HTML5</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#css-3"/></svg>CSS3</li>
+            </ul>
           </div>
           <div>
-            <h4 class="font-heading font-bold text-white text-base">Diogo Soneghete de Almeida</h4>
-            <p class="text-xs text-slate-500">Desenvolvedor Full-Stack | Vila Velha – ES</p>
+            <h3 data-i18n="backend">Back-end e APIs</h3>
+            <ul class="tags tech-list">
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#nodejs-icon"/></svg>Node.js</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#python"/></svg>Python</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#fastapi-icon"/></svg>FastAPI</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#java"/></svg>Java</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#spring-icon"/></svg>Spring Boot</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#c-sharp"/></svg>C#</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#rest"/></svg>REST</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="infrastructure">Dados e infraestrutura</h3>
+            <ul class="tags tech-list">
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#supabase-icon"/></svg>Supabase</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#postgresql"/></svg>PostgreSQL</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#mysql-icon"/></svg>MySQL</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#sqlite"/></svg>SQLite</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#docker-icon"/></svg>Docker</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#aws-s3"/></svg>AWS S3</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#oracle-cloud"/></svg>Oracle Cloud</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#linux-tux"/></svg>Linux</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#git-icon"/></svg>Git</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#github-icon"/></svg>GitHub</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="ai">IA e automação</h3>
+            <ul class="tags tech-list">
+              <li><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span data-i18n="generative">IA generativa</span></li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#openai-icon"/></svg>GPT</li>
+              <li><svg class="tech-logo" aria-hidden="true"><use href="./assets/skills.svg#claude-icon"/></svg>Claude</li>
+              <li><svg aria-hidden="true"><use href="#i-terminal"/></svg><span data-i18n="prompts">Engenharia de prompts</span></li>
+              <li><svg aria-hidden="true"><use href="#i-workflow"/></svg><span data-i18n="automation">Automação de processos</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="languages">Idiomas</h3>
+            <ul class="tags"><li data-i18n="portuguese">Português nativo</li><li data-i18n="english">Inglês intermediário</li><li data-i18n="spanish">Espanhol básico</li></ul>
+          </div>
+          <div id="qualidades">
+            <h3 data-i18n="qualities">Qualidades profissionais</h3>
+            <ul class="tags"><li data-i18n="learning">Aprendizado contínuo</li><li data-i18n="problemSolving">Resolução de problemas</li><li data-i18n="teamwork">Trabalho em equipe</li><li data-i18n="initiative">Proatividade</li><li data-i18n="analysis">Pensamento analítico</li><li data-i18n="adaptability">Adaptabilidade</li></ul>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Quick Links -->
-        <div class="flex flex-wrap justify-center gap-6 text-sm">
-          <a href="#sobre" class="hover:text-cyan-400 transition-colors">Sobre</a>
-          <a href="#projetos" class="hover:text-cyan-400 transition-colors">Projetos</a>
-          <a href="#formacao" class="hover:text-cyan-400 transition-colors">Formação</a>
-          <a href="#experiencia" class="hover:text-cyan-400 transition-colors">Experiência</a>
-          <a href="#habilidades" class="hover:text-cyan-400 transition-colors">Habilidades</a>
-          <a href="#contato" class="hover:text-cyan-400 transition-colors">Contato</a>
+    <section id="contato" class="block tinted">
+      <div class="wrap split contact">
+        <div>
+          <h2 data-i18n="talk">Vamos conversar?</h2>
+          <p data-i18n="opportunities">Estou disponível para novos projetos, vagas CLT, contratos PJ e trabalhos freelance.</p>
+          <div class="channel">
+            <a href="mailto:diogosonegueti@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg> diogosonegueti@gmail.com</a>
+            <button data-copy-email class="icon" aria-label="Copiar e-mail" data-en-label="Copy email address" title="Copiar e-mail" data-en-title="Copy email address"><svg aria-hidden="true"><use href="#i-copy"/></svg></button>
+          </div>
+          <div class="channel">
+            <a href="https://wa.me/5527988495578" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg> +55 (27) 98849-5578</a>
+          </div>
+          <div class="channel">
+            <a href="https://www.linkedin.com/in/diogo-soneghete/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
+            <a href="https://github.com/DiogoSoneghete" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+          </div>
         </div>
+        <form id="contact-form">
+          <div class="fields">
+            <label><span data-i18n="name">Nome</span><input name="name" autocomplete="name" required></label>
+            <label><span data-i18n="email">E-mail</span><input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label><span data-i18n="subject">Assunto</span><input name="subject" required></label>
+          <label><span data-i18n="message">Mensagem</span><textarea name="message" rows="4" required></textarea></label>
+          <div class="form-actions">
+            <button class="btn primary" value="gmail"><svg aria-hidden="true"><use href="#i-mail"/></svg> <span data-i18n="gmail">Abrir Gmail</span></button>
+            <button class="btn" value="whatsapp"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp</button>
+            <button class="link" value="copy"><svg aria-hidden="true"><use href="#i-copy"/></svg> <span data-i18n="copy">Copiar mensagem</span></button>
+          </div>
+          <p data-i18n="confirm">Você confere a mensagem e confirma o envio no aplicativo escolhido.</p>
+        </form>
       </div>
+    </section>
+  </main>
 
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <p>© <span id="current-year">2026</span> Diogo Soneghete de Almeida. Todos os direitos reservados.</p>
-      </div>
-
-    </div>
+  <footer class="wrap">
+    <span>© <span id="current-year"></span> Diogo Soneghete de Almeida</span>
+    <a href="#home"><span data-i18n="top">Voltar ao topo</span> <svg aria-hidden="true"><use href="#i-down"/></svg></a>
   </footer>
-
-  <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl bg-slate-900/95 dark:bg-white/95 text-white dark:text-slate-900 text-sm font-semibold shadow-2xl backdrop-blur-md border border-slate-700 dark:border-slate-200 pointer-events-none opacity-0 translate-y-4 transition-all duration-300 flex items-center gap-2">
-    <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-    </svg>
-    <span id="toast-message">Mensagem copiada!</span>
-  </div>
-
-  <!-- Botão Voltar ao Topo -->
-  <button 
-    id="back-to-top" 
-    type="button" 
-    aria-label="Voltar ao topo da página" 
-    class="fixed bottom-6 right-6 z-40 p-3 rounded-2xl bg-cyan-600 text-white shadow-lg hover:bg-cyan-500 opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4 focus-visible:ring-2 focus-visible:ring-cyan-500"
-  >
-    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
-    </svg>
-  </button>
-
-  <!-- Script JS -->
-  <script type="module" src="./script.js"></script>
+  <dialog id="project-modal" aria-labelledby="modal-title">
+    <div class="dialog-inner">
+      <button class="icon close" aria-label="Fechar detalhes" data-en-label="Close details" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      <span class="date" id="modal-category"></span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-description"></p>
+      <h3 data-i18n="challenge">Desafio</h3>
+      <p id="modal-problem"></p>
+      <h3 data-i18n="outcome">Resultado</h3>
+      <p id="modal-result"></p>
+      <h3 data-i18n="tech">Tecnologias</h3>
+      <ul class="tags"></ul>
+      <a class="btn primary" target="_blank" rel="noopener noreferrer"><span></span><svg aria-hidden="true"><use href="#i-external"/></svg></a>
+    </div>
+  </dialog>
+  <div id="toast" role="status"></div>
 </body>
 </html>
